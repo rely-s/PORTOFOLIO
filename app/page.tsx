@@ -34,21 +34,21 @@ export default function Home() {
             <div className="map-stack">
               <Image
                 priority
-                src="/map-base.svg"
+                src={process.env.NEXT_PUBLIC_BASE_PATH + "/map-base.svg"}
                 alt=""
                 width={640}
                 height={480}
               />
               <Image
                 priority
-                src="/map-grid.svg"
+                src={process.env.NEXT_PUBLIC_BASE_PATH + "/map-grid.svg"}
                 alt=""
                 width={640}
                 height={480}
               />
               <Image
                 priority
-                src="/layers.svg"
+                src={process.env.NEXT_PUBLIC_BASE_PATH + "/layers.svg"}
                 alt="Exploded map study showing district boundaries around Padang over a grid and an illustrative mesh"
                 width={640}
                 height={480}

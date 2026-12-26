@@ -6,7 +6,7 @@ export function Media({ project: p }: { project: Project }) {
   return p.cover ? (
     <Image
       className="w-full"
-      src={p.cover}
+      src={process.env.NEXT_PUBLIC_BASE_PATH + p.cover}
       width={640}
       height={400}
       alt={p.alt!}

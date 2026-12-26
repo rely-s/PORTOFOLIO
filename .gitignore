@@ -1,5 +1,7 @@
 node_modules/
 .next/
+pages-dist/
+out/
 *.tsbuildinfo
 next-env.d.ts
 map.json
