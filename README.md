@@ -1,5 +1,9 @@
 # rely.studio
 
+[Live portfolio](https://rely-s.github.io/PORTOFOLIO/)
+
+GitHub Pages serves the root of the `gh-pages` branch. Updates to `main` require a separate deployment. To regenerate the static files in PowerShell, set `$env:GITHUB_PAGES='true'`, run `npm run build`, then `node pages-export.cjs`. Publish the contents of `pages-dist` including `.nojekyll` to the deployment branch. Clear the variable with `Remove-Item Env:GITHUB_PAGES` before local development.
+
 Run `npm ci` and `npm run dev` from the project directory. The app uses local font packages and static content in `app/data.ts`. No environment variables or external services are required.
 
 ## Review
