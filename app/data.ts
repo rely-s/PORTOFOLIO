@@ -45,8 +45,8 @@ export const projects: Project[] = [
       "Visitors can enter the tour from an illustrated overview, jump between six rooms or drag and pinch to explore the space.",
     implementation:
       "The overview and 3D scene share the selected room. Each room has coordinates that guide the camera. A floor plan remains available on devices without WebGL 2.",
-    cover: "/mori.webp",
-    alt: "Illustrated overview of MORI Café",
+    cover: "/mori.jpg",
+    alt: "MORI Café homepage with the headline “Find your moment of calm” beside an illustrated café and garden",
   },
   {
     slug: "terai-pocket",
