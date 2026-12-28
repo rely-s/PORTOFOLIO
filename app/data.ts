@@ -67,6 +67,8 @@ export const projects: Project[] = [
   },
   {
     slug: "sentiment",
+    cover: "/sentiment.svg",
+    alt: "Speech bubbles expressing positive, neutral and negative opinions",
     title: "Monitoring Sentimen Masyarakat",
     summary:
       "Text analysis of public feedback on government services and policy in Indonesia.",
@@ -82,6 +84,8 @@ export const projects: Project[] = [
   },
   {
     slug: "smart-bk",
+    cover: "/smart-bk.svg",
+    alt: "A student and counselor exchanging messages on a phone",
     title: "Smart BK Care",
     summary:
       "A mobile counseling platform for high school students in West Sumatra.",
@@ -97,6 +101,8 @@ export const projects: Project[] = [
   },
   {
     slug: "ai-face",
+    cover: "/ai-face.svg",
+    alt: "Facial landmark mesh with points highlighted around one eye",
     title: "AI-FACE",
     summary:
       "A research tool for studying facial movement in recorded sessions.",
@@ -112,6 +118,8 @@ export const projects: Project[] = [
   },
   {
     slug: "retail",
+    cover: "/retail.svg",
+    alt: "A yellow parcel on warehouse shelves",
     title: "Warehouse Retail",
     summary:
       "A data warehouse for studying Indonesian retail sales, payments and returns.",
@@ -127,6 +135,8 @@ export const projects: Project[] = [
   },
   {
     slug: "sitinjau",
+    cover: "/sitinjau.svg",
+    alt: "Illustrated mountain road with a truck rounding a bend",
     title: "Sitinjau Lauik Traffic Monitoring",
     summary:
       "Field research on traffic monitoring along the Sitinjau Lauik road.",
@@ -137,6 +147,8 @@ export const projects: Project[] = [
   },
   {
     slug: "forecasting",
+    cover: "/forecasting.svg",
+    alt: "Illustrative sales chart with a dotted line for projected demand",
     title: "Frozen Food Sales Forecasting",
     summary:
       "A study of sales trends and forecast error for frozen food products.",

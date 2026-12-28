@@ -29,7 +29,7 @@ export default async function Case(props: Props) {
       </small>
       <figure className="my-10">
         <Media project={p} />
-        {p.cover && (
+        {p.slug === "sumbar" && (
           <figcaption className="meta mt-2">
             Map study · District boundaries near Padang, West Sumatra
           </figcaption>
