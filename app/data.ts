@@ -56,7 +56,6 @@ export const projects: Project[] = [
       "A web and Android prototype for tracking spending, setting budgets and planning savings.",
     categories: ["Web", "Mobile"],
     tech: ["Next.js", "Flutter", "Dart"],
-    repo: "Terai_Pocket",
     question:
       "How would a change in everyday spending affect a savings goal?",
     method:
@@ -93,7 +92,6 @@ export const projects: Project[] = [
       "A mobile counseling platform for high school students in West Sumatra.",
     categories: ["Mobile"],
     tech: ["Dart"],
-    repo: "Smart-BK",
     question:
       "How can students reach a school counselor or report a concern from their phone?",
     method:
@@ -111,7 +109,6 @@ export const projects: Project[] = [
       "A research tool for studying facial movement in recorded sessions.",
     categories: ["AI & Data", "Research"],
     tech: ["Python", "FACS"],
-    repo: "AI-FACE",
     question:
       "How can researchers describe changes in facial movement across a video session?",
     method:
