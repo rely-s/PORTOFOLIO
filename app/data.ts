@@ -32,6 +32,40 @@ export const projects: Project[] = [
     alt: "Map study of West Sumatra with Padang marked on the coast",
   },
   {
+    slug: "mori-cafe",
+    title: "MORI Café",
+    summary:
+      "An interactive 3D tour of a fictional Japanese matcha and coffee house.",
+    categories: ["Web"],
+    tech: ["Next.js", "TypeScript", "Three.js", "React Three Fiber", "WebGL"],
+    repo: "Mori-cafe",
+    question:
+      "How can visitors explore a café on a small screen without losing their sense of direction?",
+    method:
+      "Visitors can enter the tour from an illustrated overview, jump between six rooms or drag and pinch to explore the space.",
+    implementation:
+      "The overview and 3D scene share the selected room. Each room has coordinates that guide the camera. A floor plan remains available on devices without WebGL 2.",
+    cover: "/mori.webp",
+    alt: "Illustrated overview of MORI Café",
+  },
+  {
+    slug: "terai-pocket",
+    title: "Terai Pocket",
+    summary:
+      "A web and Android prototype for tracking spending, setting budgets and planning savings.",
+    categories: ["Web", "Mobile"],
+    tech: ["Next.js", "Flutter", "Dart"],
+    repo: "Terai_Pocket",
+    question:
+      "How would a change in everyday spending affect a savings goal?",
+    method:
+      "The prototype pairs a spending overview with budgets, savings goals and simulations so users can try different plans with sample transactions.",
+    implementation:
+      "The Next.js and Flutter demos keep changes in memory for the current session. Users can reset the sample data and try another scenario without connecting a bank account.",
+    cover: "/terai.png",
+    alt: "Desktop preview of the Terai Pocket web app",
+  },
+  {
     slug: "sentiment",
     title: "Monitoring Sentimen Masyarakat",
     summary:

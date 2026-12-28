@@ -404,6 +404,11 @@ html {
 .action {
   margin-top: 24px;
 }
+.card:not(.feature) img {
+  aspect-ratio: 1.6;
+  object-fit: cover;
+  object-position: top;
+}
 .placeholder {
   aspect-ratio: 1.6;
   background: #edf5f7;
