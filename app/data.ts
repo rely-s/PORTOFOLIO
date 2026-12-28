@@ -85,8 +85,9 @@ export const projects: Project[] = [
   },
   {
     slug: "smart-bk",
-    cover: "/smart-bk.svg",
-    alt: "A student and counselor exchanging messages on a phone",
+    cover: "/smart-bk-mockup.webp",
+    coverSize: [1586, 992],
+    alt: "Smart BK Care mockup showing the home screen and counseling schedule on two phones",
     title: "Smart BK Care",
     summary:
       "A mobile counseling platform for high school students in West Sumatra.",

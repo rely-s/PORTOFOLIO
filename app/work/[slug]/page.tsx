@@ -29,6 +29,11 @@ export default async function Case(props: Props) {
       </small>
       <figure className="my-10">
         <Media project={p} />
+        {p.slug === "smart-bk" && (
+          <figcaption className="meta mt-2">
+            AI-generated concept mockup of the home screen and counseling schedule.
+          </figcaption>
+        )}
         {p.slug === "sumbar" && (
           <figcaption className="meta mt-2">
             Map study · District boundaries near Padang, West Sumatra
