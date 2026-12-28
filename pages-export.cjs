@@ -12,3 +12,14 @@ for (const name of fs.readdirSync(output, { recursive: true })) {
 }
 fs.writeFileSync(path.join(output, ".nojekyll"), "");
 
+// Keep existing bookmarks working on GitHub Pages, which serves static HTML.
+const oldWallet = path.join(output, "work", "terai-pocket");
+fs.mkdirSync(oldWallet, { recursive: true });
+fs.writeFileSync(
+  path.join(oldWallet, "index.html"),
+  `<!doctype html><html lang="en"><head><meta charset="utf-8">
+  <meta http-equiv="refresh" content="0;url=../wise-wallet/">
+  <title>Wise Wallet</title></head>
+  <body><a href="../wise-wallet/">Open Wise Wallet</a></body></html>`
+);
+

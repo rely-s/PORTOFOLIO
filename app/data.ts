@@ -50,8 +50,8 @@ export const projects: Project[] = [
     alt: "MORI Café homepage with the headline “Find your moment of calm” beside an illustrated café and garden",
   },
   {
-    slug: "terai-pocket",
-    title: "Terai Pocket",
+    slug: "wise-wallet",
+    title: "Wise Wallet",
     summary:
       "A web and Android prototype for tracking spending, setting budgets and planning savings.",
     categories: ["Web", "Mobile"],
@@ -62,8 +62,9 @@ export const projects: Project[] = [
       "The prototype pairs a spending overview with budgets, savings goals and simulations so users can try different plans with sample transactions.",
     implementation:
       "The Next.js and Flutter demos keep changes in memory for the current session. Users can reset the sample data and try another scenario without connecting a bank account.",
-    cover: "/terai.png",
-    alt: "Desktop preview of the Terai Pocket web app",
+    cover: "/wise-wallet.webp",
+    coverSize: [1586, 992],
+    alt: "Wise Wallet spending dashboard on a laptop and savings goal on a phone",
   },
   {
     slug: "sentiment",
