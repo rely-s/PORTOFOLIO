@@ -11,6 +11,7 @@ export type Project = {
   method?: string;
   implementation?: string;
   cover?: string;
+  coverSize?: [number, number];
   alt?: string;
 };
 export const projects: Project[] = [
@@ -101,8 +102,9 @@ export const projects: Project[] = [
   },
   {
     slug: "ai-face",
-    cover: "/ai-face.svg",
-    alt: "Facial landmark mesh with points highlighted around one eye",
+    cover: "/ai-face-live.png",
+    coverSize: [1454, 1082],
+    alt: "AI-FACE Live Camera in standby with camera settings and facial action units",
     title: "AI-FACE",
     summary:
       "A research tool for studying facial movement in recorded sessions.",

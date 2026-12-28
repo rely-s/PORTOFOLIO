@@ -5,10 +5,11 @@ import { type Project, projects } from "./data";
 export function Media({ project: p }: { project: Project }) {
   return p.cover ? (
     <Image
-      className="w-full"
+      className="w-full h-auto"
+      data-fit={p.slug === "ai-face" ? "contain" : undefined}
       src={process.env.NEXT_PUBLIC_BASE_PATH + p.cover}
-      width={640}
-      height={400}
+      width={p.coverSize?.[0] ?? 640}
+      height={p.coverSize?.[1] ?? 400}
       alt={p.alt!}
     />
   ) : (

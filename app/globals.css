@@ -409,6 +409,11 @@ html {
   object-fit: cover;
   object-position: top;
 }
+.card:not(.feature) img[data-fit="contain"] {
+  object-fit: contain;
+  object-position: center;
+  background: #f2f2f7;
+}
 .placeholder {
   aspect-ratio: 1.6;
   background: #edf5f7;
