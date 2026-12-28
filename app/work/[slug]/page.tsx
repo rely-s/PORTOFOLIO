@@ -29,7 +29,7 @@ export default async function Case(props: Props) {
       </small>
       <figure className="my-10">
         <Media project={p} />
-        {p.slug === "wise-wallet" && (
+        {p.slug === "saku-wallet" && (
           <figcaption className="meta mt-2">
             AI-generated concept mockup with sample spending and savings data.
           </figcaption>
