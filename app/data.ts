@@ -33,6 +33,24 @@ export const projects: Project[] = [
     alt: "Map study of West Sumatra with Padang marked on the coast",
   },
   {
+    slug: "neoma",
+    title: "Neoma",
+    summary:
+      "A web app that groups meeting transcripts by topic and links each quote back to the conversation.",
+    categories: ["AI & Data", "Web"],
+    tech: ["Next.js", "TypeScript", "Python", "PWA"],
+    repo: "Neoma",
+    question:
+      "How can someone follow a topic that comes up several times in a long meeting?",
+    method:
+      "Readers can explore a map of related passages, filter by topic and select a quote to read the surrounding discussion in the transcript.",
+    implementation:
+      "The Next.js app connects to a local Python service. Once a transcript has at least 15 meaningful passages, the user can start topic analysis with a local model. The single-user pilot uses synthetic audio for testing.",
+    cover: "/neoma.png",
+    coverSize: [1440, 1277],
+    alt: "Desktop landing page for Neoma, a meeting analysis app",
+  },
+  {
     slug: "mori-cafe",
     title: "MORI Café",
     summary:
@@ -92,13 +110,13 @@ export const projects: Project[] = [
     summary:
       "A mobile counseling platform for high school students in West Sumatra.",
     categories: ["Mobile"],
-    tech: ["Dart"],
+    tech: ["Flutter", "Dart"],
     question:
       "How can students reach a school counselor or report a concern from their phone?",
     method:
       "The app gives counseling, screening and case reporting separate entry points so students can choose how to ask for support.",
     implementation:
-      "The Dart code groups screens by feature, including a counseling hub, case reports and educational resources.",
+      "The Flutter interface uses Minangkabau motifs and respects reduced motion preferences. The app bundles the Merriweather typeface so it stays available offline.",
   },
   {
     slug: "ai-face",
